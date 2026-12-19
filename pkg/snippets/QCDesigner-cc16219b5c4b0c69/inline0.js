@@ -1,0 +1,1 @@
+export function base_url() { return new URL('.', document.baseURI).href; }
